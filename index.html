@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mary O'Malley</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #f7f2ff, #e7f0ff);
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #5b3cc4, #9b5de5);
+            color: white;
+            padding-bottom: 50px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+        }
+
+        nav h1 {
+            font-size: 26px;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 8%;
+            gap: 40px;
+        }
+
+        .hero-text {
+            max-width: 550px;
+        }
+
+        .hero-text h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: white;
+            color: #5b3cc4;
+            padding: 12px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #f2eaff;
+        }
+
+        .hero-image img {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 6px solid white;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        main {
+            width: 85%;
+            margin: 40px auto;
+        }
+
+        .card {
+            background-color: white;
+            padding: 35px;
+            margin-bottom: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .card h2,
+        .image-section h2 {
+            color: #5b3cc4;
+            margin-bottom: 15px;
+            font-size: 30px;
+        }
+
+        .interest-list {
+            margin-top: 15px;
+            margin-left: 25px;
+        }
+
+        .interest-list li {
+            margin-bottom: 10px;
+        }
+
+        .image-section {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .gallery {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .gallery img {
+            width: 280px;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 16px;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        th {
+            background-color: #5b3cc4;
+            color: white;
+            padding: 14px;
+        }
+
+        td {
+            padding: 14px;
+            border-bottom: 1px solid #ddd;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f6f0ff;
+        }
+
+        .link-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .link-buttons a {
+            background-color: #5b3cc4;
+            color: white;
+            padding: 12px 18px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .link-buttons a:hover {
+            background-color: #9b5de5;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #222;
+            color: white;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        @media screen and (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text h2 {
+                font-size: 36px;
+            }
+
+            .hero-image img {
+                width: 220px;
+                height: 220px;
+            }
+
+            main {
+                width: 92%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h1>Mary O'Malley</h1>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#interests">Interests</a></li>
+                <li><a href="#goals">Goals</a></li>
+                <li><a href="#links">Links</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero">
+            <div class="hero-text">
+                <h2>Hello, I'm Mary!</h2>
+                <p>
+                    Welcome to my personal website! This page shares a little bit about who I am,
+                    what I enjoy, and what I hope to accomplish in the future.
+                </p>
+                <a href="#about" class="button">Learn More</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="profile.jpg" alt="A photo representing me">
+            </div>
+        </section>
+    </header>
+
+    <main>
+
+        <section id="about" class="card">
+            <h2>About Me</h2>
+            <p>
+                My name is Mary O'Malley, and I am a current senior completing a Business 
+                Administration Degree at Fordham University's Gabelli School of business, 
+                concentrating in Finance and Management. In my time at Fordham I have developed 
+                skills in relationship building, leadership, and group management.
+            </p>
+        </section>
+
+        <section id="interests" class="card">
+            <h2>My Interests</h2>
+            <p>Here are a few things I enjoy:</p>
+
+            <ul class="interest-list">
+                <li>Event planning and campus activities</li>
+                <li>Travel and learning about different cultures</li>
+                <li>Oil painting and creative activities</li>
+            </ul>
+        </section>
+
+        <section class="image-section">
+            <h2>Gallery</h2>
+            <p>A few images that represent my interests:</p>
+
+            <div class="gallery">
+                <img src="image1.jpg" alt="Creative work">
+                <img src="image2.jpg" alt="Travel or city photo">
+                <img src="image3.jpg" alt="School or personal interest">
+            </div>
+        </section>
+
+        <section id="goals" class="card">
+            <h2>My Goals</h2>
+            <p>
+                I am interested in a future that combines creativity, communication,
+                and strategy. Whether I am working on a class project, helping organize an event,
+                or learning a new digital tool, I try to stay curious and open-minded.
+            </p>
+
+            <table>
+                <tr>
+                    <th>Goal</th>
+                    <th>Why It Matters</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>Improve my web design skills</td>
+                    <td>To create better digital projects</td>
+                    <td>In Progress</td>
+                </tr>
+                <tr>
+                    <td>Build professional experience</td>
+                    <td>To prepare for my career</td>
+                    <td>Ongoing</td>
+                </tr>
+                <tr>
+                    <td>Continue learning new tools</td>
+                    <td>To become more creative and adaptable</td>
+                    <td>Always Learning</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="links" class="card">
+            <h2>Helpful Links</h2>
+            <p>
+                Websites:
+            </p>
+
+            <div class="link-buttons">
+                <a href="https://www.fordham.edu/" target="_blank">Fordham University</a>
+                <a href="www.linkedin.com/in/mary-o-malley-77510a33a" target="_blank">LinkedIn</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created by Mary O'Malley | CISC 1100 Final Project</p>
+    </footer>
+
+</body>
+</html>
